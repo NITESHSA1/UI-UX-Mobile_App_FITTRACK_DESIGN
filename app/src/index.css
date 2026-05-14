@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* FitTrack Design System Colors */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 168 76% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 348 90% 70%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 168 76% 42%;
+    --radius: 0.75rem;
+
+    /* Custom FitTrack Colors */
+    --fittrack-primary: #14B8A6;
+    --fittrack-primary-dark: #0D9488;
+    --fittrack-primary-light: #5EEAD4;
+    --fittrack-primary-50: #F0FDFA;
+    --fittrack-navy: #0F172A;
+    --fittrack-slate: #64748B;
+    --fittrack-slate-light: #94A3B8;
+    --fittrack-border: #E2E8F0;
+    --fittrack-bg-white: #FFFFFF;
+    --fittrack-bg-cool: #F8FAFC;
+    --fittrack-bg-warm: #F1F5F9;
+    --fittrack-coral: #F97316;
+    --fittrack-coral-light: #FFF7ED;
+    --fittrack-lavender: #A78BFA;
+    --fittrack-lavender-light: #F5F3FF;
+    --fittrack-mint: #34D399;
+    --fittrack-mint-light: #ECFDF5;
+    --fittrack-rose: #FB7185;
+    --fittrack-rose-light: #FFF1F2;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, #14B8A6 0%, #0D9488 100%);
+  }
+  .gradient-coral {
+    background: linear-gradient(135deg, #F97316 0%, #FB923C 100%);
+  }
+  .gradient-mint {
+    background: linear-gradient(135deg, #34D399 0%, #10B981 100%);
+  }
+  .gradient-lavender {
+    background: linear-gradient(135deg, #A78BFA 0%, #8B5CF6 100%);
+  }
+  .shadow-glow {
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.25);
+  }
+  .shadow-glow-coral {
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.25);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #14B8A6 0%, #0D9488 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
